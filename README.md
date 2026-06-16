@@ -23,8 +23,6 @@ A highly stylized, custom web portfolio built for **Pablo Tengo**, a professiona
 
 ## 📸 Interface Previews
 
-*(Instructions: Add screenshots of the portfolio here to show the design to recruiters directly on GitHub)*
-
 ### Homepage & Brutalist Menu
 ![Homepage Preview](./screenshot-home.png)
 
